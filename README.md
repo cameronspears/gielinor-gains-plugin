@@ -18,6 +18,8 @@ every click and press every key yourself.
 
 ## Install
 
+The plugin is waiting for approval on the RuneLite Plugin Hub ([request](https://github.com/runelite/plugin-hub/pull/20309)). Once it's approved:
+
 1. Open RuneLite and click the wrench icon to open Configuration.
 2. Click **Plugin Hub** at the bottom.
 3. Search for **Gielinor Gains** and click **Install**.
