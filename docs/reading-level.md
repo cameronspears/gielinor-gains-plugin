@@ -18,12 +18,13 @@ abbreviations and names as one syllable, and grade only sentences, not labels su
 | Market list | 3.3              | 3.8         | 24        |
 | GE guide    | 0.3              | —           | —         |
 | Settings    | 2.7              | —           | —         |
-| README      | 3.3              | —           | —         |
+| README      | 3.5              | —           | —         |
 
 The GE guide grades so low because its lines are short commands ("Click Confirm.").
 
-Measured 25 October 2026. The settings, GE guide and README rows were re-measured with this
-repo's test on 3 November 2026, after the v2 README; the site scorer wasn't re-run for them.
+The table dates from 25 October 2026. We ran this repo’s test again for Settings and the GE guide on
+3 November 2026. The [README test](../src/test/java/com/gielinorgains/ReadingLevelTest.java) scored
+3.5 on 28 December 2026. We haven’t run the site scorer again.
 
 The box's reasons for not suggesting an item, and its fallback sentence, are the site's own, word for
 word: `GoldenStringsTest` checks them against the site's `golden-strings.json`.

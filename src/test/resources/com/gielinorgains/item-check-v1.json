@@ -29,7 +29,7 @@
         "qty": 15000,
         "expectedProfit": 15535,
         "profitIfAllSells": 60000,
-        "chance": 0.681
+        "chance": 0.426
       },
       "record": {
         "avgReturn": 0.011,

@@ -57,7 +57,8 @@ To find the item in the GE search, the box shows the fewest letters that bring i
 ![The GE search, with the letters to type](docs/images/guide-search.png)
 
 Each slot shows its next step and its expected profit after the 2% tax. When a slot frees up, Trader
-picks the next trade. **Up next** shows what that will be. **Today so far** adds up your profit.
+picks the next trade. **Up next** shows the item and the profit Trader expects for the amount it plans to buy.
+**Today so far** adds up your profit.
 
 If the game shows something else, use **Already done** or **Skip for now**. If a sale hasn't moved
 for 8 hours, Trader suggests a lower price. It guides you through Modify to change it.
@@ -143,12 +144,15 @@ The Settings tab has your account, Unlink and your budget. The rest are in RuneL
 This plugin talks to gielinorgains.com, a third-party server. RuneLite doesn't run or check it. Like
 any website, our server sees your IP address and your RuneLite version.
 
-**Without signing in**, it sends nothing about you or your account:
+**Before you sign in**, the plugin can make these requests.
 
 - It downloads one public list of prices for all items, at most once every 5 minutes. It does this only
   while the Market tab is open or you use the GE.
 - When you set up an offer for an item we don't suggest, it asks for that item's price. That tells our
   server which item you looked at.
+- When you open the Trade tab, the plugin asks for a sign-in code. It sends a device code to check
+  if you approved the link on the website.
+- Gear Up downloads its public list of items. See **Gear** below for what stays on your device.
 
 **If you sign in**, it also sends:
 
