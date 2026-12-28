@@ -92,13 +92,16 @@ final class TraderRules
 		double margin = (double) unitProfit / buy;
 		double hours = p.hoursEach == null ? 24 : p.hoursEach * qty;
 		// The site's fitted factor, term by term in its order so the figure matches to the coin.
+		// Bound only the model inputs. Capital, margin and profit use the actual offer price.
+		double volume = Math.min(27_000_000, Math.max(140, p.volume));
+		double price = Math.min(2_400_000, Math.max(5, buy));
 		double factor = 1.980024
 			+ -0.193279 * Math.log10(Math.max(1_000, buy * qty))
 			+ -0.120917 * Math.log10(Math.min(24, Math.max(0.05, hours > 0 ? hours : 24)))
-			+ -0.027242 * Math.log10(Math.max(1, p.volume))
+			+ -0.027242 * Math.log10(volume)
 			+ -1.173707 * Math.min(0.2, Math.max(0, margin))
 			+ (margin < 0.01 ? -0.003528 : 0)
-			+ -0.065367 * Math.log10(buy);
+			+ -0.065367 * Math.log10(price);
 		double all = (double) unitProfit * qty;
 		return Math.round(Math.min(all, all * factor));
 	}
